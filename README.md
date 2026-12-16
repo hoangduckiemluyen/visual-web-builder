@@ -23,7 +23,7 @@ This application uses ``` DnD (Drag-and-Drop) ``` and ``` visual functionality `
 
 [![My Skills](https://skillicons.dev/icons?i=yarn,react,vite,mui,ts)](https://skillicons.dev)
 
-- **Yarn**:
+- **Yarn**
 - **React**
 - **Vite**
 - **Material UI**
@@ -81,21 +81,21 @@ cd ./VisualWebBuilder
 3. **Install dependencies**
 
 ``` bash 
-npm install
+yarn
 ```
 <br>
 
 4. **Build the project**
 
 ``` bash 
-npm run build
+yarn build
 ```
 <br>
 
 5. **Run locally**
 
 ``` bash 
-npm run preview
+yarn preview
 ```
 
 <br><br>
