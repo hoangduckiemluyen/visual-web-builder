@@ -1,36 +1,50 @@
-import { useColorScheme} from "@mui/material"
-import Button from "@mui/material/Button"
-import Typography from "@mui/material/Typography"
+import Container from "@mui/material/Container"
+import Box from "@mui/material/Box"
 
+import Declaration from "./Declaration" 
 
-function ChangeThemeButton() {
-
-  const { mode, setMode } = useColorScheme();
-  
-  return (
-    <Button variant="outlined" color="info" onClick={()=>{
-      setMode( mode === 'light' ? 'system' : 'light')
-      console.log(mode)
-      
-      }}>
-        {mode === 'light' ? 'turn dark' : 'turn light'}
-    </Button>
-  )
-}
+const Decl = Declaration
 
 function App() {
 
   return (
 
     <>
+      <Container  disableGutters maxWidth={false}  sx={{
+                  height: Decl.app.height, 
+                  backgroundColor: 'primary.main'}}
+      >
+        <Box sx={{width: Decl.app.appBar.width, 
+                  height: Decl.app.appBar.height, 
+                  backgroundColor: "red"}}
+        >
 
-      <ChangeThemeButton />
-      <Typography variant="h1" color="primary"> Hello world</Typography>
-      <Typography variant="h2" color="secondary"> Hello world</Typography>
-      <Typography variant="h3" color="error"> Hello world</Typography>
-      
-      <Button variant="text" color="secondary">Button 2</Button>
-      <Button variant="contained" color="error">Button 3</Button>
+        </Box>
+
+        <Box sx={{width: Decl.app.boardBar.width, 
+                  height: Decl.app.boardBar.height, 
+                  backgroundColor: "pink"}}
+        >
+
+        </Box>
+
+        <Box sx={{width: Decl.app.boardContent.width, 
+                  height: `calc( ${ 
+                    Decl.app.height} - ( 
+                    ${Decl.app.appBar.height} + 
+                    ${Decl.app.boardBar.height} + 
+                    ${Decl.app.footer.height}) )`, 
+                  backgroundColor: "white"}}
+        >
+
+        </Box>
+        <Box sx={{width: Decl.app.footer.width, 
+                  height: Decl.app.footer.height, 
+                  backgroundColor: "black"}}
+        >
+
+        </Box>
+      </Container>
     </>
   )
 }

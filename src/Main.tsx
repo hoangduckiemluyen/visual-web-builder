@@ -4,11 +4,11 @@ import CssBaseline from '@mui/material/CssBaseline'
 import { ThemeProvider } from "@mui/material"
 
 import App from './App.tsx'
-import Theme from './Theme.tsx'
+import theme from './Theme'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <ThemeProvider theme={Theme}>
+    <ThemeProvider theme={theme}>
       <CssBaseline />
       <App />
     </ThemeProvider>
