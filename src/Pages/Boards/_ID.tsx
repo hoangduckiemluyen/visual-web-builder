@@ -1,29 +1,27 @@
-import Container from "@mui/material/Container"
-import Box from "@mui/material/Box"
+import Container from "@mui/material/Container";
+import Box       from "@mui/material/Box";
 
-function Board () {
+import Appbar    from "@vwb/Components/Appbar/Appbar";
 
+function Board() {
   return (
-      <Container  disableGutters maxWidth={false}  sx={{
-                  height: (theme)=> theme.custom.appHeight, 
-                  backgroundColor: 'primary.main'}}
-      >
+    <Container
+      disableGutters
+      maxWidth = {false}
+      sx = {{ height: (theme) => theme.custom.appHeight}}
+    >
+      {/* Appbar --------------------------------------------- */}
+      <Appbar />
 
-        <Box sx={{width: '100%',
-                  height: (theme)=> theme.custom.appBarHeight, 
-                  backgroundColor: "pink"}}
-        >
-          
-        </Box>
-
-        <Box sx={{width: '100%', 
-                  height: (theme)=> `calc(${theme.custom.appHeight} - ${theme.custom.appBarHeight})`, 
-                  backgroundColor: "red"}}
-        >
-
-        </Box>
-      </Container>
-  )
+      {/* Board content --------------------------------------- */}
+      <Box
+        sx={{
+          width: "100%",
+          height: (theme) => `calc(${theme.custom.appHeight} - ${theme.custom.appBarHeight})`,
+        }}
+      ></Box>
+    </Container>
+  );
 }
 
-export default Board
+export default Board;

@@ -1,6 +1,6 @@
-import {createTheme} from "@mui/material/styles"
+import { createTheme } from "@mui/material/styles"
 
-declare module '@mui/material/styles' {
+declare module "@mui/material/styles" {
   interface Theme {
     custom: Record<string, any>
   }
@@ -9,20 +9,121 @@ declare module '@mui/material/styles' {
   }
 }
 
-const theme = createTheme ({
-  custom: {
-    appHeight : "100vh",
-    appBarHeight : "50px",
-    navBarHeight : "60px",
-  },
-  cssVariables: {
-    colorSchemeSelector: 'class'
-  },
-  colorSchemes: {
-    light: true,
-    dark: true,
-  }
-})
+const theme = createTheme(
+  {
+    custom: {
+      appHeight   : "100vh",
+      appBarHeight: "50px",
+      navBarHeight: "60px",
+      fontSize    : '0.8rem',
+      iconHeigh   : '20px',
+      iconFontSize: '1.2rem'
+    },
 
+    cssVariables: {
+      colorSchemeSelector: 'class'
+    },
+
+    colorSchemes: {
+      light: true,
+      dark: true,
+    },
+
+    components: {
+
+      MuiButton: {
+        styleOverrides: {
+          root: {
+            '&[data-variant="vwbCustom"]': {
+              textTransform: 'none',
+              fontSize     : '0.8rem',
+              padding      : '4px 8px',
+              // minWidth: 0,
+              color: 'var(--mui-palette-text-primary)',
+              '&:hover': {
+                color: 'var(--mui-palette-primary-main)',
+                background: 'transparent'
+              },
+            },
+          }
+        }
+      },
+      
+      
+      MuiInputLabel: {
+        styleOverrides: {
+          root: {
+            '&[data-variant="vwbCustom"]': {
+              color:'var(--mui-palette-text-primary)',
+              fontSize: '0.8rem',
+              top: '1px'
+            }
+          }
+        }
+      },
+
+      MuiSelect: {
+        styleOverrides: {
+          root: {
+            '&[data-variant="vwbCustom"]': {
+              height: '30px !important',
+            },
+            '&[data-variant="vwbCustom"] .MuiOutlinedInput-notchedOutline': {
+              borderColor:'var(--mui-palette-text-primary)',
+              borderWidth: '1px'
+            },
+          },
+          icon: {
+            '.MuiInputBase-root[data-variant="vwbCustom"] &': {
+              color: 'var(--mui-palette-text-primary)',
+            }
+          },
+          select: {
+            '.MuiInputBase-root[data-variant="vwbCustom"] & .MuiTypography-root': {
+              fontSize: '0.8rem',
+              color: 'var(--mui-palette-text-primary)',
+              position: 'relative',
+              top: '1px',
+            },
+            '.MuiInputBase-root[data-variant="vwbCustom"] & svg, .MuiInputBase-root[data-variant="vwbCustom"] & i': {
+              height: '20px',
+              color: 'var(--mui-palette-text-primary)',
+              position: 'relative',
+              top: '1px',
+            }
+          }
+        }
+      },
+
+      MuiMenuItem: {
+        styleOverrides: {
+          root: {
+            '& .MuiTypography-root': {
+              fontSize: '0.8rem',
+              color: 'var(--mui-palette-text-primary)',
+            },
+            '& svg, & i': {
+              height: '20px',
+              color: 'var(--mui-palette-text-primary)',
+            }
+          }
+        }
+      },
+
+      MuiAvatar: {
+        styleOverrides: {
+          root: {
+            '&[data-variant="vwbCustom"]' : {
+              height: '40px',
+              width: 'auto',
+              aspectRatio: '1/1'
+            }
+          }
+        }
+      }
+
+    }
+  }
+)
 
 export default theme
