@@ -6,28 +6,29 @@
 
 ## ✨ Introduction
 
-This application uses ``` DnD (Drag-and-Drop) ``` and ``` visual functionality ``` to create a static web page and export it as a ``` ZIP ``` file. The ``` ZIP ``` contains ``` HTML ``` , ``` CSS ``` and ``` JS ``` files.
+This application uses `DnD (Drag-and-Drop)` and `visual functionality` to create a static web page and export it as a `ZIP` file. The `ZIP` contains `HTML` , `CSS` and `JS` files.
 
 <br>
 
 ## 🚀 Live Demo
 
-<!-- Start building your website right away in your browser — no installation required:<br> 
+<!-- Start building your website right away in your browser — no installation required:<br>
 👉 **[Launch Visual Website Builder](https://link-website-cua-ban.com)** -->
 
-🚧 *Live demo is currently under development and will be available soon!*
+🚧 _Live demo is currently under development and will be available soon!_
 
 <br>
 
 ## 📚 Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=yarn,react,vite,mui,ts)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=yarn,react,vite,mui,ts,babel)](https://skillicons.dev)
 
 - **Yarn**
 - **React**
 - **Vite**
 - **Material UI**
 - **Typescript**
+- **Babel**
 
 <br>
 
@@ -66,35 +67,39 @@ This application uses ``` DnD (Drag-and-Drop) ``` and ``` visual functionality `
 
 1. **Clone the repository**
 
-``` bash 
-git clone https://github.com/hoangduckiemluyen/VisualWebBuilder.git 
+```bash
+git clone https://github.com/hoangduckiemluyen/VisualWebBuilder.git
 ```
+
 <br>
 
 2. **Go to the Project folder**
 
-``` bash 
+```bash
 cd ./VisualWebBuilder
 ```
+
 <br>
 
 3. **Install dependencies**
 
-``` bash 
+```bash
 yarn
 ```
+
 <br>
 
 4. **Build the project**
 
-``` bash 
+```bash
 yarn build
 ```
+
 <br>
 
 5. **Run locally**
 
-``` bash 
+```bash
 yarn preview
 ```
 
