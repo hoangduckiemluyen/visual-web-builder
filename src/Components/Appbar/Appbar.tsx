@@ -22,7 +22,7 @@ function Appbar() {
         borderColor   : 'primary.main'
       }}
     >
-      {/* <Brand /> */}
+      <Brand />
 
       <Box 
         sx={{
@@ -40,6 +40,7 @@ function Appbar() {
       <Box sx = {{
         display: 'flex',
         alignItems: 'center',
+        gap: 2
       }}>
 
         <Search />
