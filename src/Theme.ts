@@ -31,6 +31,41 @@ const theme = createTheme(
 
     components: {
 
+      MuiCssBaseline: {
+        styleOverrides: {
+          body: {
+            // firefox
+            '*': {
+              scrollbarWidth: 'thin',
+              scrollbarColor: 'var(--mui-palette-text-primary) transparent'
+            },
+            /* width */
+            '*::-webkit-scrollbar': {
+              width: '4px',
+              height: '4px',
+            },
+
+            /* Track */
+            '*::-webkit-scrollbar-track': {
+              background: 'transparent'
+            },
+
+            /* Handle */
+            '*::-webkit-scrollbar-thumb': {
+              background: 'var(--mui-palette-primary-main)',
+              borderRadius: '8px'
+            },
+
+            /* Handle on hover */
+            '*::-webkit-scrollbar-thumb:hover': {
+              background: 'var(--mui-palette-primary-main)'
+            }
+
+            
+          }
+        }
+      },
+
       MuiButton: {
         styleOverrides: {
           root: {
@@ -116,7 +151,7 @@ const theme = createTheme(
         styleOverrides: {
           root: {
             '&[data-variant="vwbCustom"]' : {
-              height: '36px',
+              height: '34px',
               width: 'auto',
               aspectRatio: '1/1'
             }
