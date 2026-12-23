@@ -33,19 +33,19 @@ function ThemeSelect() {
           onChange ={handleChange}
         >
           <MenuItem data-variant='vwbCustom' value={'light'}>
-            <Box sx={{display: 'flex', alignItems: 'center', gap: 2, minWidth: '90px'}}>
+            <Box sx={{display: 'flex', alignItems: 'center', gap: 2, minWidth: '80px'}}>
               <Brightness5OutlinedIcon />
               <Typography>Light</Typography>
             </Box>
           </MenuItem>
           <MenuItem data-variant='vwbCustom' value={'dark'}>
-            <Box sx={{display: 'flex', alignItems: 'center', gap: 2, minWidth: '90px'}}>
+            <Box sx={{display: 'flex', alignItems: 'center', gap: 2, minWidth: '80px'}}>
               <DarkModeOutlinedIcon />
               <Typography>Dark</Typography>
             </Box>
           </MenuItem>
           <MenuItem data-variant='vwbCustom' value={'system'}>
-            <Box sx={{display: 'flex', alignItems: 'center', gap: 2, minWidth: '90px'}}>
+            <Box sx={{display: 'flex', alignItems: 'center', gap: 2, minWidth: '80px'}}>
               <DesktopWindowsOutlinedIcon />
               <Typography >System</Typography>
             </Box>
