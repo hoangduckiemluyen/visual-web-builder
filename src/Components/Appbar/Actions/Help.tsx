@@ -5,8 +5,8 @@ import HelpOutlineOutlinedIcon from '@mui/icons-material/HelpOutlineOutlined'
 function Help() {
   return (
     <Tooltip title='Help'>
-      <Button variant='vwbCustom' >
-        <HelpOutlineOutlinedIcon sx={{height: '20px !important', fontWeight: 100}}/>
+      <Button data-variant='vwbCustom' sx={{minWidth: 0}}>
+        <HelpOutlineOutlinedIcon />
       </Button>
     </Tooltip>
   )

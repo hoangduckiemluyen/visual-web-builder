@@ -1,17 +1,18 @@
-import ExtensionIcon from '@mui/icons-material/Extension'
-import Box           from '@mui/material/Box'
-import Typography    from '@mui/material/Typography'
+import Button              from '@mui/material/Button'
+import AppRegistrationIcon from '@mui/icons-material/AppRegistration';
+import Typography          from '@mui/material/Typography'
 
 function Brand() {
 
   return (
-    <Box sx = {{
+    <Button sx = {{
       display: 'flex',
       alignItems: 'center',
+      minWidth: 0
     }}>
-      <ExtensionIcon sx = {{fontSize : '2rem', color: 'primary.main'}} />
-      <Typography variant='body1' >VWB</Typography>
-    </Box>
+      <AppRegistrationIcon sx = {{fontSize : '2rem', color: 'primary.main'}} />
+      {/* <Typography data-variant='vwbCustom' >VWB</Typography> */}
+    </Button>
   )
 }
 

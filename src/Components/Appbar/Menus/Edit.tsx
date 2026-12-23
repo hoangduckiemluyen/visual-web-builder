@@ -1,15 +1,16 @@
-import * as React   from "react"
-import Button       from "@mui/material/Button"
-import Menu         from "@mui/material/Menu"
-import MenuItem     from "@mui/material/MenuItem"
-import Divider      from "@mui/material/Divider"
-import ListItemText from "@mui/material/ListItemText"
-import ListItemIcon from "@mui/material/ListItemIcon"
-import Typography   from "@mui/material/Typography"
-import ContentCut   from "@mui/icons-material/ContentCut"
-import ContentCopy  from "@mui/icons-material/ContentCopy"
-import ContentPaste from "@mui/icons-material/ContentPaste"
-import Cloud        from "@mui/icons-material/Cloud"
+import * as React             from 'react'
+import Button                 from '@mui/material/Button'
+import Menu                   from '@mui/material/Menu'
+import MenuItem               from '@mui/material/MenuItem'
+import Divider                from '@mui/material/Divider'
+import ListItemText           from '@mui/material/ListItemText'
+import ListItemIcon           from '@mui/material/ListItemIcon'
+import Typography             from '@mui/material/Typography'
+import ContentCut             from '@mui/icons-material/ContentCut'
+import ContentCopy            from '@mui/icons-material/ContentCopy'
+import ContentPaste           from '@mui/icons-material/ContentPaste'
+import Cloud                  from '@mui/icons-material/Cloud'
+import ExpandMoreOutlinedIcon from '@mui/icons-material/ExpandMoreOutlined'
 
 function Edit() {
   const id                   = React.useId()
@@ -27,10 +28,11 @@ function Edit() {
   return (
     <div>
       <Button 
-        data-variant         ="vwbCustom"
+        data-variant         ='vwbCustom'
+        endIcon              = {<ExpandMoreOutlinedIcon sx={{height: (theme)=>theme.custom.fontSize}}/>}
         id                   ={buttonId}
         aria-controls        ={open ? menuId    : undefined}
-        aria-haspopup        ="true"
+        aria-haspopup        ='true'
         aria-expanded        ={open}
         onClick              ={handleClick}
       >
@@ -43,41 +45,41 @@ function Edit() {
         onClose              ={handleClose}
         slotProps            ={{
           list               : {
-            "aria-labelledby": buttonId         
+            'aria-labelledby': buttonId         
           }                  
         }}
       >
         <MenuItem>
           <ListItemIcon>
-            <ContentCut fontSize="small" />
+            <ContentCut fontSize='small' />
           </ListItemIcon>
           <ListItemText>Cut</ListItemText>
-          <Typography variant="body2" sx={{ color: "text.secondary" }}>
+          <Typography variant='body2' sx={{ color: 'text.secondary' }}>
             ⌘X
           </Typography>
         </MenuItem>
         <MenuItem>
           <ListItemIcon>
-            <ContentCopy fontSize="small" />
+            <ContentCopy fontSize='small' />
           </ListItemIcon>
           <ListItemText>Copy</ListItemText>
-          <Typography variant="body2" sx={{ color: "text.secondary" }}>
+          <Typography variant='body2' sx={{ color: 'text.secondary' }}>
             ⌘C
           </Typography>
         </MenuItem>
         <MenuItem>
           <ListItemIcon>
-            <ContentPaste fontSize="small" />
+            <ContentPaste fontSize='small' />
           </ListItemIcon>
           <ListItemText>Paste</ListItemText>
-          <Typography variant="body2" sx={{ color: "text.secondary" }}>
+          <Typography variant='body2' sx={{ color: 'text.secondary' }}>
             ⌘V
           </Typography>
         </MenuItem>
         <Divider />
         <MenuItem>
           <ListItemIcon>
-            <Cloud fontSize="small" />
+            <Cloud fontSize='small' />
           </ListItemIcon>
           <ListItemText>Web Clipboard</ListItemText>
         </MenuItem>

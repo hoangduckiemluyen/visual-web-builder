@@ -1,11 +1,12 @@
-import * as React   from "react"
-import Button       from "@mui/material/Button"
-import Menu         from "@mui/material/Menu"
-import MenuItem     from "@mui/material/MenuItem"
-import Divider      from "@mui/material/Divider"
-import ListItemText from "@mui/material/ListItemText"
-import ListItemIcon from "@mui/material/ListItemIcon"
-import Check        from '@mui/icons-material/Check';
+import * as React             from 'react'
+import Button                 from '@mui/material/Button'
+import Menu                   from '@mui/material/Menu'
+import MenuItem               from '@mui/material/MenuItem'
+import Divider                from '@mui/material/Divider'
+import ListItemText           from '@mui/material/ListItemText'
+import ListItemIcon           from '@mui/material/ListItemIcon'
+import Check                  from '@mui/icons-material/Check'
+import ExpandMoreOutlinedIcon from '@mui/icons-material/ExpandMoreOutlined'
 
 function View() {
   const id          = React.useId()
@@ -23,10 +24,11 @@ function View() {
   return (
     <div>
       <Button
-        data-variant         ="vwbCustom"
+        data-variant         ='vwbCustom'
+        endIcon              = {<ExpandMoreOutlinedIcon sx={{height: (theme)=>theme.custom.fontSize}}/>}
         id                   ={buttonId}
         aria-controls        ={open ? menuId : undefined}
-        aria-haspopup        ="true"
+        aria-haspopup        ='true'
         aria-expanded        ={open}
         onClick              ={handleClick}
       >
@@ -39,7 +41,7 @@ function View() {
         onClose              ={handleClose}
         slotProps            ={{
           list               : {
-            "aria-labelledby": buttonId      ,
+            'aria-labelledby': buttonId      ,
           }                  ,
         }}
       >

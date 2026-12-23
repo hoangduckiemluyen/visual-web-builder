@@ -28,14 +28,17 @@ function User() {
   return (
     <div>
       <Button
+        data-variant         ='vwbCustom'
         id                   ={buttonId}
         aria-controls        ={open ? menuId : undefined}
         aria-haspopup        ="true"
         aria-expanded        ={open}
         onClick              ={handleClick}
+        sx                   ={{minWidth: 0}}
       >
         <Avatar data-variant='vwbCustom' alt="Luyen Hoang" src="https://scontent.fbmv1-1.fna.fbcdn.net/v/t39.30808-6/876505670_1622328449364101_6936774797754101027_n.jpg?stp=dst-jpg_tt6&cstp=mx959x960&ctp=s959x960&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=wSilAwcFiPEQ7kNvwEOrhDM&_nc_oc=AdonanWwwRncbxq3UqxkljFqc03T24vKcN-FdZOFEkQ1Iy1kcC2muNOe8s6a5c8PoC97AL4ZtNxYtezsra9jZCLs&_nc_zt=23&_nc_ht=scontent.fbmv1-1.fna&_nc_gid=Y-376L4aez3-95qSSkFDDw&_nc_ss=7b389&oh=00_AQVC1ynaedKOlYIyK_oEN0VoHaUAPhZtmLz_XeDQj-aGWA&oe=6B2C7C20" />
       </Button>
+
       <Menu
         id                   ={menuId}
         anchorEl             ={anchorEl}
