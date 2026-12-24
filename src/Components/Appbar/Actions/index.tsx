@@ -1,8 +1,10 @@
-import Box         from '@mui/material/Box'
-import ThemeSelect from '@vwb/Components/ThemeSelect'
-import User        from './User'
-import Search      from './Search'
-import Help        from './Help'
+import Box          from '@mui/material/Box'
+import ThemeSelect  from '@vwb/Components/ThemeSelect'
+import User         from './User'
+import Search       from './Search'
+import Help         from './Help'
+import Notification from './Notification'
+import Scale        from './Scale'
 
 function Actions () {
 
@@ -14,8 +16,10 @@ function Actions () {
     }}>
 
       <Search />
-      <Help />
+      <Scale />
       <ThemeSelect />
+      <Help />
+      <Notification />
       <User />
     </Box>
   )
