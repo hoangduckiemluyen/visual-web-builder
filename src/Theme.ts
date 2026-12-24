@@ -1,6 +1,7 @@
-import { createTheme } from "@mui/material/styles"
+import { createTheme } from '@mui/material/styles'
+import type {} from '@mui/x-tree-view/themeAugmentation'
 
-declare module "@mui/material/styles" {
+declare module '@mui/material/styles' {
   interface Theme {
     custom: Record<string, any>
   }
@@ -12,9 +13,9 @@ declare module "@mui/material/styles" {
 const theme = createTheme(
   {
     custom: {
-      appHeight   : "100vh",
-      appBarHeight: "50px",
-      navBarHeight: "60px",
+      appHeight   : '100vh',
+      appBarHeight: '50px',
+      navBarHeight: '60px',
       fontSize    : '0.875rem',
       iconHeigh   : '20px',
       iconFontSize: '1.2rem'
@@ -30,6 +31,19 @@ const theme = createTheme(
     },
 
     components: {
+
+      MuiTreeItem: {
+      styleOverrides: {
+        label: {
+          fontSize: '0.875rem',
+        },
+        iconContainer: {
+          '& svg': {
+            fontSize: '1.2rem',
+          },
+        },
+      },
+    },
 
       MuiCssBaseline: {
         styleOverrides: {
