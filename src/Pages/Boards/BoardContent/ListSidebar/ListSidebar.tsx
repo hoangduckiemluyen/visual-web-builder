@@ -1,10 +1,11 @@
 import Box        from '@mui/material/Box'
 import Typography from '@mui/material/Typography'
-import Structure  from './Structure'
-import Tools      from './Tools'
+import Structure  from './Structure/Structure'
+import Tools      from './Tools/Tools'
+import Properties from './Properties/Properties'
 
 
-function Sidebar () {
+function ListSidebar () {
 
   return (
     <Box sx={{
@@ -23,9 +24,10 @@ function Sidebar () {
       }}>Structure</Typography>
 
       {/* <Structure /> */}
-        <Tools />
+      {/* <Tools /> */}
+        <Properties />
     </Box>
   )
 }
 
-export default Sidebar
+export default ListSidebar

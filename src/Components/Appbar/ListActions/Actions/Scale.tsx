@@ -14,7 +14,6 @@ function Scale() {
     selected = event.target.value
   }
 
-
   return (
 
     <Box>

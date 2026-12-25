@@ -1,10 +1,10 @@
 import Box        from '@mui/material/Box'
-import Structure  from './Structure'
-import Tools      from './Tools'
-import Properties from './Properties'
-import Settings   from './Settings'
+import Structure  from './Activities/Structure'
+import Tools      from './Activities/Tools'
+import Properties from './Activities/Properties'
+import Settings   from './Activities/Settings'
 
-function Activities () {
+function ListActivities () {
 
   return (
     <Box sx={{
@@ -26,4 +26,4 @@ function Activities () {
   )
 }
 
-export default Activities
+export default ListActivities

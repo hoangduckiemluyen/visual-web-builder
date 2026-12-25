@@ -1,7 +1,7 @@
 import Box     from '@mui/material/Box'
-import Brand   from '@vwb/Components/Brand'
-import Menu    from './Menu'
-import Actions from './Actions'
+import Brand   from '@vwb/Components/Brand/Brand'
+import Menu    from './ListMenus/ListMenus'
+import Actions from './ListActions/ListActions'
 
 
 function Appbar() {
