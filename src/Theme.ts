@@ -32,19 +32,6 @@ const theme = createTheme(
 
     components: {
 
-      MuiTreeItem: {
-      styleOverrides: {
-        label: {
-          fontSize: '0.875rem',
-        },
-        iconContainer: {
-          '& svg': {
-            fontSize: '1.2rem',
-          },
-        },
-      },
-    },
-
       MuiCssBaseline: {
         styleOverrides: {
           body: {
@@ -80,6 +67,19 @@ const theme = createTheme(
         }
       },
 
+      MuiTreeItem: {
+        styleOverrides: {
+          label: {
+            fontSize: '0.875rem',
+          },
+          iconContainer: {
+            '& svg': {
+              fontSize: '1.2rem',
+            },
+          },
+        },
+      },
+
       MuiButton: {
         styleOverrides: {
           root: {
@@ -93,6 +93,53 @@ const theme = createTheme(
                 color: 'var(--mui-palette-primary-main)',
                 background: 'transparent'
               },
+            },
+          }
+        }
+      },
+
+      MuiTextField: {
+        styleOverrides: {
+          root: {
+            '&[data-variant="vwbCustom"]': {
+              height: '30px',
+              textTransform: 'none',
+              fontSize     : '0.875rem',
+              color: 'var(--mui-palette-text-primary)',
+              '&:hover': {
+                color: 'var(--mui-palette-primary-main)',
+                background: 'transparent'
+              },
+              '& .MuiInputBase-root': {
+                height: '100%',
+                fontSize: '0.875rem',
+              },
+              '& .MuiInputBase-input': {
+                height: '30px',
+                boxSizing: 'border-box',
+              },
+              '& .MuiOutlinedInput-root': {
+                borderWidth: '1px',
+                outline: 'none',
+                '& fieldset': { borderColor: 'var(--mui-palette-text-primary)', borderWidth: '1px' }, // mặc định
+                '&:hover fieldset': { borderColor: '#0284c7' }, // hover
+                '&.Mui-focused fieldset': { borderColor: '#dc2626' }, // focus
+                '&.Mui-error fieldset': { borderColor: '#dc2626' }, // error
+              },
+
+              '& .MuiFormLabel-root': {
+                fontSize: '0.875rem',
+                height: '30px',
+                top: '2px'
+              },
+              '& .MuiFormLabel-root:not(.MuiInputLabel-shrink)': {
+                transform: 'translate(12px, 3px) scale(1)',
+              },
+              // Trạng thái đã nổi lên trên viền
+              '& .MuiFormLabel-root.MuiInputLabel-shrink': {
+                transform: 'translate(14px, -9px) scale(0.75)',
+              },
+              
             },
           }
         }

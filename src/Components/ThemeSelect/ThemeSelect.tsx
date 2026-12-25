@@ -25,12 +25,12 @@ function ThemeSelect() {
       <FormControl fullWidth size='small'>
         <InputLabel id="mode-select-label" data-variant='vwbCustom'>Mode</InputLabel>
         <Select  
-          data-variant='vwbCustom'
-          labelId  ="mode-select-label"
-          id       ="mode-select"
-          value    ={mode}
-          label    ={mode}
-          onChange ={handleChange}
+          data-variant = 'vwbCustom'
+          labelId      = "mode-select-label"
+          id           = "mode-select"
+          value        = {mode}
+          label        = {mode}
+          onChange     = {handleChange}
         >
           <MenuItem data-variant='vwbCustom' value={'light'}>
             <Box sx={{display: 'flex', alignItems: 'center', gap: 2, minWidth: '80px'}}>

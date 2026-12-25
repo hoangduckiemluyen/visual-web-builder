@@ -1,12 +1,12 @@
 import Box      from '@mui/material/Box'
-import MenuIcon from '@mui/icons-material/Menu';
-import File     from './File'
-import Edit     from './Edit'
-import View     from './View'
-import Export   from './Export'
-import { Button } from '@mui/material';
+import Button   from '@mui/material/Button'
+import MenuIcon from '@mui/icons-material/Menu'
+import File     from './Menus/File'
+import Edit     from './Menus/Edit'
+import View     from './Menus/View'
+import Export   from './Menus/Export'
 
-function Menu () {
+function ListMenu () {
 
   return (
     <>
@@ -41,4 +41,4 @@ function Menu () {
   )
 }
 
-export default Menu
+export default ListMenu

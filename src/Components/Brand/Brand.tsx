@@ -8,9 +8,9 @@ function Brand() {
   return (
     <Tooltip title='Visual Web Builder'>
       <Button sx = {{
-      display: 'flex',
+      display   : 'flex',
       alignItems: 'center',
-      minWidth: 0
+      minWidth  : 0
     }}>
       <AppRegistrationIcon sx = {{fontSize : '1.8rem', color: 'primary.main'}} />
       {/* <Typography data-variant='vwbCustom' >VWB</Typography> */}
