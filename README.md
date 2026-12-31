@@ -81,34 +81,27 @@ cd ./VisualWebBuilder
 
 <br>
 
-3. **Install Yarn**
+3. **Install dependencies**
 
 ```bash
-npm install --global yarn@1
+npm install
 ```
 
 <br>
 
-4. **Install dependencies**
+4. **Build the project**
 
 ```bash
-yarn install
+npm run build
 ```
 
 <br>
 
-5. **Build the project**
+5. **Run locally**
 
 ```bash
-yarn build
-```
 
-<br>
-
-6. **Run locally**
-
-```bash
-yarn preview
+npm run preview
 ```
 
 <br><br>
