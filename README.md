@@ -22,7 +22,7 @@ This application uses `DnD (Drag-and-Drop)` and `visual functionality` to create
 ## 📚 Tech Stack
 
 [![My Skills](https://skillicons.dev/icons?i=vite,react,js,tailwind)](https://skillicons.dev)
-<img src="./public/radix-ui.webp" style="width: 45px; height: 45px; border-radius: 13px; margin-left: 4px; border:1px solid grey" alt="Radix UI" />
+<img src="./public/radix-ui.webp" style="width: 48px; height: 48px; border-radius: 13px; margin-left: 4px; border:1px solid grey" alt="Radix UI" />
 
 - **Vite**
 - **React**
