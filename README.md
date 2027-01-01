@@ -1,6 +1,15 @@
+<div align="center">
+
 # 🧩 Visual Web Builder
 
 <i>Visual design. Clean structure.</i>
+
+![Vite](https://img.shields.io/badge/Vite-000000?style=flat-square&logo=vite&logoColor=white)
+![React](https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-000000?style=flat-square&logo=tailwindcss&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
+</div>
 
 <br>
 
@@ -16,19 +25,6 @@ This application uses `DnD (Drag-and-Drop)` and `visual functionality` to create
 👉 **[Launch Visual Website Builder](https://link-website-cua-ban.com)** -->
 
 🚧 _Live demo is currently under development and will be available soon!_
-
-<br>
-
-## 📚 Tech Stack
-
-[![My Skills](https://skillicons.dev/icons?i=vite,react,js,tailwind)](https://skillicons.dev)
-<img src="./public/radix-ui.webp" style="width: 48px; height: 48px; border-radius: 13px; margin-left: 4px; border:1px solid grey" alt="Radix UI" />
-
-- **Vite**
-- **React**
-- **Javascript**
-- **Tailwind**
-- **Radix UI**
 
 <br>
 
