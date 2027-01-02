@@ -29,7 +29,7 @@ function Menu({className}) {
           </MenubarGroup>
         </MenubarContent>
       </MenubarMenu>
-  </Menubar>
+    </Menubar>
   )
 }
 
