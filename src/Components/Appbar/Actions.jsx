@@ -1,14 +1,14 @@
+import ThemeToggle from '@vwb/Components/ThemeToggle'
 import Fullscreen  from './Actions/Fullscreen'
 import Help        from './Actions/Help'
-import AppSettings    from './Actions/AppSettings'
-import ThemeSwitch from './Actions/ThemeSwitch'
+import AppSettings from './Actions/AppSettings'
 import User        from './Actions/User'
 
 function Actions({className}) {
 
   return (
     <div className={className}>
-      <ThemeSwitch />
+      <ThemeToggle />
       <Help />
       <AppSettings />
       <User />
