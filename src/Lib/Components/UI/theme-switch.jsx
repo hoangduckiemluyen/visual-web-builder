@@ -1,4 +1,4 @@
-import { useState }                  from "react"
+import React                         from "react"
 import { Switch as SwitchPrimitive } from "@base-ui/react/switch"
 import { cn }                        from "cn"
 
@@ -7,10 +7,13 @@ function ThemeSwitch({
   size = "default",
   checkedIcon,
   uncheckedIcon,
+  onChanged,
   ...props
 }) {
-  const [isDark, setIsDark] = useState(false)
 
+  checkedIcon    = checkedIcon    === undefined ? ""  : checkedIcon
+  uncheckedIcon  = uncheckedIcon  === undefined ? ""  : uncheckedIcon
+  
   return (
     <SwitchPrimitive.Root
       data-slot="switch"
@@ -20,7 +23,7 @@ function ThemeSwitch({
         className
       )}
       {...props}
-      onCheckedChange={()=> setIsDark(!isDark)}
+      onCheckedChange={onChanged}
     >
       <SwitchPrimitive.Thumb
         data-slot="switch-thumb"
@@ -31,7 +34,7 @@ function ThemeSwitch({
         dark:data-checked:bg-primary-foreground 
         dark:data-checked:text-inherit
         group-data-[size=default]/switch:data-unchecked:translate-x-0 group-data-[size=sm]/switch:data-unchecked:translate-x-0 dark:data-unchecked:bg-foreground"
-        render={isDark ? checkedIcon : uncheckedIcon}
+        render={props['checked'] ? checkedIcon : uncheckedIcon}
       /> 
     </SwitchPrimitive.Root>
   )
