@@ -1,11 +1,11 @@
-import Appbar from "@vwb/Components/Appbar.jsx";
+import Appbar from '@vwb/Components/Appbar.jsx'
 
 function Board() {
 
 
   return (
     <>
-      <div className="h-screen w-screen overflow-hidden flex gap-1 p-1 flex-col">
+      <div className='h-screen w-screen overflow-hidden flex gap-1 p-1 flex-col'>
         <Appbar />
 
       </div>

@@ -1,26 +1,25 @@
-import { Maximize } from "lucide-react"
-import { Button }   from "@vwb/Lib/Components/UI/button"
 import {
   Tooltip,
   TooltipContent,
   TooltipTrigger,
-} from "@vwb/Lib/Components/UI/tooltip"
+} from '@vwb/Lib/Components/UI/tooltip'
+
+import { Maximize } from 'lucide-react'
+import { Button }   from '@vwb/Lib/Components/UI/button'
 
 function Fullscreen() {
 
   return (
     <Tooltip>
       <TooltipTrigger render={
-        <Button variant="ghost" size="icon">
+        <Button variant='ghost' size='icon'>
           <Maximize />
         </Button>
       } />
-        
-      <TooltipContent side="bottom">
+      <TooltipContent side='bottom'>
         <p>Fullscreen</p>
       </TooltipContent>
     </Tooltip>
-    
   )
 }
 
